@@ -1,0 +1,40 @@
+# Favicon Setup - SADEX XIDIGOD HOSPITAL
+
+## ✅ Waxa la Sameeyay
+
+1. ✅ favicon.svg - SVG favicon (modern browsers)
+2. ✅ index.html - favicon links waa la daray
+
+## 🎨 Favicon Design
+
+- Blue circle background (#2563eb)
+- 3 white stars (Sadex Xidigod)
+- White stethoscope icon
+- 32x32px size
+
+## 🔄 Sida loo Arko
+
+1. Refresh website-ka: **Ctrl + Shift + R**
+2. Close oo reopen browser tab-ka
+3. Eeg browser tab-ka - logo cusub waa inuu muuqday!
+
+## 📱 Browser Support
+
+- ✅ Chrome, Edge, Firefox - favicon.svg
+- ✅ Safari, older browsers - favicon.ico (fallback)
+
+## 🖼️ Haddii aad Rabto PNG/ICO Favicon
+
+Haddii aad rabto inaad isticmaasho sawirka PNG ama ICO:
+
+1. Convert logo.svg → favicon.ico (32x32px)
+2. Kaydi: public/favicon.ico
+3. Waa diyaar!
+
+### Online Tools:
+- https://favicon.io/
+- https://realfavicongenerator.net/
+
+---
+
+**Favicon cusub waa diyaar! Refresh garee browser-ka!** 🎉
